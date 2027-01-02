@@ -545,6 +545,7 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
     <li><a href="#sides">Sides</a></li>
     <li><a href="#castles">Castles</a></li>
     <li><a href="#new">New</a></li>
+    <li><a href="#versions">Versions</a></li>
     <li><a href="#features">Features</a></li>
     <li><a href="#commands">Commands</a></li>
     <li><a href="#install">Install</a></li>
@@ -563,11 +564,11 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
     <h1 aria-label="Unstable War"><span class="o">Unstable</span><span class="n">War</span></h1>
     <p class="sub">Overworld against Nether. Armies that think. 210 castles, cities and hideouts from the Unstable SMP, built block by block in your own world.</p>
     <div class="row hero-cta">
-      <a class="btn btn-xl" href="https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.0/Unstable-War-1.2.0.zip"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M7 1h2v7h2v2h-1v1H9v1H7v-1H6v-1H5V8h2zM2 13h12v2H2z"/></svg>Download <small>202 MB zip</small></a>
+      <a class="btn btn-xl" href="https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.1/Unstable-War-1.2.1.zip"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M7 1h2v7h2v2h-1v1H9v1H7v-1H6v-1H5V8h2zM2 13h12v2H2z"/></svg>Download <small>202 MB zip</small></a>
       <a class="btn gh" href="#castles">See the castles</a>
     </div>
     <ul class="hero-meta" aria-label="Requirements">
-      <li><span>Version</span><b>1.2.0</b></li>
+      <li><span>Version</span><b>1.2.1</b></li>
       <li><span>Minecraft</span><b>26.2</b></li>
       <li><span>Fabric</span><b>0.19+</b></li>
       <li><span>Price</span><b>Free</b></li>
@@ -660,8 +661,14 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
   .nw p{color:var(--ink2)}.nw code{font:600 .92em ui-monospace,monospace;color:var(--ink);background:var(--card2);padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}
   </style>
   <div class="wrap reveal">
-    <span class="kick"><i></i>Version 1.2.0</span>
+    <span class="kick"><i></i>Version 1.2.1</span>
     <h2>What's new</h2>
+    <div class="nw">
+      <article><h3>Clean land around castles</h3><p>In new worlds, hills no longer stick into rooms and courtyards, and the land slopes up to the castle instead of ending in a cliff.</p></article>
+      <article><h3>Visit any player</h3><p>Type <code>/tp NAME</code> with a name from the TAB list to go to that player's home. The list now shows up to 60 names, so you can read them.</p></article>
+      <article><h3>Spawn fixed</h3><p><code>/spawn</code> and coming back after a ban put you on top of spawn, not inside the stone.</p></article>
+    </div>
+    <p class="lead" style="margin-top:44px"><b>Added in 1.2.0</b></p>
     <div class="nw">
       <article><h3>Arenas with real fights</h3><p>Two players fight in 10 arenas, and a new fight starts every minute. The winner takes a prize, like a netherite sword, a mace or an enchanted golden apple.</p></article>
       <article><h3>Join the fight</h3><p>Stand in the ring of blue soul flames at an arena's entry. Win and the prize is yours. Lose and you keep your things.</p></article>
@@ -680,6 +687,54 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
       <article><h3>Works with Lithium</h3><p>The mod and Lithium now run together, so you can use both for a smoother game.</p></article>
     </div>
   </div>
+</section>
+
+<section id="versions" style="padding-top:40px">
+  <style>
+  .vp{margin-top:30px;padding:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+  .vp-l{display:flex;flex-wrap:wrap;gap:10px}
+  .vp-l button{font:600 16px Inter,system-ui,sans-serif;color:var(--ink2);background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:10px 18px;cursor:pointer}
+  .vp-l button[aria-pressed=true]{background:var(--ow);border-color:var(--ow);color:#06121f}
+  .vp-l button:focus-visible,.vp select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .vp label{display:block;margin:22px 0 8px;color:var(--dim)}
+  .vp select{font:600 17px Inter,system-ui,sans-serif;color:var(--ink);background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:11px 14px;width:min(100%,320px)}
+  .vp-r{margin-top:22px;padding-top:22px;border-top:1px solid var(--line);min-height:150px}
+  .vp-r h3{font:24px/1.15 Bungee,sans-serif;margin-bottom:8px}.vp-r p{color:var(--ink2);max-width:62ch}.vp-r .btn{margin-top:16px}
+  .vp-ok h3{color:#62d27a}.vp-wip h3{color:var(--gold)}.vp-no h3{color:var(--ne)}
+  </style>
+  <div class="wrap reveal">
+    <span class="kick"><i></i>Versions</span>
+    <h2>Which version do I need?</h2>
+    <p class="lead">Pick how you play. You only get a download for versions that were tested.</p>
+    <div class="vp">
+      <div class="vp-l" id="vpl" role="group" aria-label="How you play"></div>
+      <label for="vps">Minecraft version</label>
+      <select id="vps"></select>
+      <div class="vp-r" id="vpr" aria-live="polite"></div>
+      <noscript><p>The mod works on Minecraft 26.2 with Fabric.</p></noscript>
+    </div>
+  </div>
+  <script>
+  (function(){
+    var D={"fabric":{"n":"Fabric","v":["26.4.1","26.4","26.3","26.2","26.1.2","26.1.1","26.1","1.21.11","1.21.10","1.21.9","1.21.8","1.21.7","1.21.6","1.21.5","1.21.4","1.21.3","1.21.2","1.21.1","1.21","1.20.6","1.20.5","1.20.4","1.20.3","1.20.2","1.20.1","1.20","1.19.4","1.19.3","1.19.2","1.19.1","1.19","1.18.2","1.18.1","1.18","1.17.1","1.17","1.16.5","1.16.4","1.16.3","1.16.2","1.16.1","1.16","1.15.2","1.15.1","1.15","1.14.4","1.14.3","1.14.2","1.14.1","1.14"],"ok":{"26.2":"https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.1/Unstable-War-1.2.1.zip"},"wip":["26.4.1","26.4","26.3"],"no":"The mod is not made for this version. Use Fabric 26.2."},"quilt":{"n":"Quilt","v":["26.4.1","26.4","26.3","26.2","26.1.2","26.1.1","26.1","1.21.11","1.21.10","1.21.9","1.21.8","1.21.7","1.21.6","1.21.5","1.21.4","1.21.3","1.21.2","1.21.1","1.21","1.20.6","1.20.5","1.20.4","1.20.3","1.20.2","1.20.1","1.20","1.19.4","1.19.3","1.19.2","1.19.1","1.19","1.18.2","1.18.1","1.18","1.17.1","1.17","1.16.5","1.16.4","1.16.3","1.16.2","1.16.1","1.16","1.15.2","1.15.1","1.15","1.14.4"],"ok":{},"wip":["26.2"],"no":"The mod is not made for this version. Use Fabric 26.2."},"neoforge":{"n":"NeoForge","v":["26.4.1","26.4","26.3","26.2","26.1.2","26.1.1","26.1","1.21.11","1.21.10","1.21.9","1.21.8","1.21.7","1.21.6","1.21.5","1.21.4","1.21.3","1.21.2","1.21.1","1.21","1.20.6","1.20.5","1.20.4","1.20.3","1.20.2","1.20.1"],"ok":{},"wip":["26.2"],"no":"The mod is not made for this version. Use Fabric 26.2."},"forge":{"n":"Forge","v":["26.4.1","26.4","26.3","26.2","26.1.2","26.1.1","26.1","1.21.11","1.21.10","1.21.9","1.21.8","1.21.7","1.21.6","1.21.5","1.21.4","1.21.3","1.21.1","1.21","1.20.6","1.20.4","1.20.3","1.20.2","1.20.1","1.20","1.19.4","1.19.3","1.19.2","1.19.1","1.19","1.18.2","1.18.1","1.18","1.17.1","1.16.5","1.16.4","1.16.3","1.16.2","1.16.1","1.15.2","1.15.1","1.15","1.14.4","1.14.3","1.14.2","1.13.2","1.12.2","1.12.1","1.12","1.11.2","1.11","1.10.2","1.10","1.9.4","1.9","1.8.9","1.8.8","1.8","1.7.10","1.7.2","1.6.4","1.6.2","1.6.1","1.5.2","1.5.1","1.4.7","1.4.6","1.4.5","1.4.4","1.4.2","1.3.2","1.2.5","1.2.4","1.2.3","1.1"],"ok":{},"wip":[],"no":"The mod does not work on Forge. Use Fabric 26.2."},"vanilla":{"n":"Vanilla","v":["26.4.1","26.4","26.3","26.2","26.1.2","26.1.1","26.1","1.21.11","1.21.10","1.21.9","1.21.8","1.21.7","1.21.6","1.21.5","1.21.4","1.21.3","1.21.2","1.21.1","1.21","1.20.6","1.20.5","1.20.4","1.20.3","1.20.2","1.20.1","1.20","1.19.4","1.19.3","1.19.2","1.19.1","1.19","1.18.2","1.18.1","1.18","1.17.1","1.17","1.16.5","1.16.4","1.16.3","1.16.2","1.16.1","1.16","1.15.2","1.15.1","1.15","1.14.4","1.14.3","1.14.2","1.14.1","1.14","1.13.2","1.13.1","1.13","1.12.2","1.12.1","1.12","1.11.2","1.11.1","1.11","1.10.2","1.10.1","1.10","1.9.4","1.9.3","1.9.2","1.9.1","1.9","1.8.9","1.8.8","1.8.7","1.8.6","1.8.5","1.8.4","1.8.3","1.8.2","1.8.1","1.8","1.7.10","1.7.9","1.7.8","1.7.7","1.7.6","1.7.5","1.7.4","1.7.3","1.7.2","1.6.4","1.6.2","1.6.1","1.5.2","1.5.1","1.4.7","1.4.6","1.4.5","1.4.4","1.4.2","1.3.2","1.3.1","1.2.5","1.2.4","1.2.3","1.2.2","1.2.1","1.1","1.0"],"ok":{},"wip":["26.2"],"wt":"Vanilla cannot run mods. A pack with only the castles is being made, without soldiers, bosses and arenas. For the whole mod, install Fabric. It is free.","no":"Vanilla cannot run mods. Install Fabric for Minecraft 26.2. It is free."},"bedrock":{"n":"Bedrock","v":["Phone, console or Windows"],"ok":{},"wip":["Phone, console or Windows"],"wt":"Bedrock cannot run Java mods, so the whole mod will never work there. A pack with only the castles is being made.","no":""}};
+    var L=document.getElementById('vpl'),S=document.getElementById('vps'),R=document.getElementById('vpr'),now='fabric';
+    function show(){
+      var d=D[now],v=S.value,name=now==='bedrock'?'Bedrock':d.n+' '+v,c,h,t,b='';
+      if(d.ok[v]){c='ok';h=name+' works';t='Tested with the newest version of the mod. You also need Fabric API for '+v+'.';b='<a class="btn" href="'+d.ok[v]+'">Download <small>202 MB zip</small></a>';}
+      else if(d.wip.indexOf(v)>=0){c='wip';h=name+' is not ready yet';t=d.wt||'This version is being made and tested. Until it is ready, use Fabric 26.2.';}
+      else{c='no';h=name+' does not work';t=d.no;}
+      R.className='vp-r vp-'+c;R.innerHTML='<h3></h3><p></p>'+b;R.children[0].textContent=h;R.children[1].textContent=t;
+    }
+    function pick(k){
+      now=k;var d=D[k];S.innerHTML='';
+      d.v.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v+(d.ok[v]?' (works)':d.wip.indexOf(v)>=0?' (not ready yet)':'');S.appendChild(o);});
+      S.value=Object.keys(d.ok)[0]||d.wip[0]||d.v[0];
+      Array.prototype.forEach.call(L.children,function(b){b.setAttribute('aria-pressed',b.dataset.k===k);});show();
+    }
+    Object.keys(D).forEach(function(k){var b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=D[k].n;b.onclick=function(){pick(k);};L.appendChild(b);});
+    S.onchange=show;pick(now);
+  })();
+  </script>
 </section>
 
 <section id="features" style="padding-top:40px">
@@ -744,10 +799,10 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
       </li>
       <li class="d3-step">
         <div class="d3-sthead"><span class="d3-num" aria-hidden="true">2</span><h3>Add the mods</h3></div>
-        <p>Unzip the <a href="#download">download</a>. Put <b class="d3-nw">unstable-war-1.2.0.jar</b> and <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> for 26.2 in your instance's <b>mods</b> folder.</p>
-        <div class="d3-panel d3-tree" role="img" aria-label="The mods folder holds two files: unstable-war-1.2.0.jar and Fabric API for 26.2">
+        <p>Unzip the <a href="#download">download</a>. Put <b class="d3-nw">unstable-war-1.2.1.jar</b> and <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> for 26.2 in your instance's <b>mods</b> folder.</p>
+        <div class="d3-panel d3-tree" role="img" aria-label="The mods folder holds two files: unstable-war-1.2.1.jar and Fabric API for 26.2">
           <div class="d3-folder"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h5l1.5 2H15v8H1z" fill="#ffc940"/><path d="M1 6h14v7H1z" fill="#e0a92a"/></svg>mods</div>
-          <div class="d3-file"><i class="d3-jar"></i>unstable-war-1.2.0.jar</div>
+          <div class="d3-file"><i class="d3-jar"></i>unstable-war-1.2.1.jar</div>
           <div class="d3-file"><i class="d3-jar d3-jar2"></i>Fabric API for 26.2</div>
         </div>
       </li>
@@ -769,10 +824,10 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
   <div class="wrap reveal">
     <div class="d3-dlcard">
       <div class="d3-dlmain">
-        <span class="kick"><i></i>Version 1.2.0</span>
+        <span class="kick"><i></i>Version 1.2.1</span>
         <h2>Join the war</h2>
         <p>One zip with the mod, every schematic, the install guide and the license. Free to play and share, not for sale.</p>
-        <a class="btn d3-big" href="https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.0/Unstable-War-1.2.0.zip">
+        <a class="btn d3-big" href="https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.1/Unstable-War-1.2.1.zip">
           <svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M7 1h2v7h2v2h-1v1H9v1H7v-1H6v-1H5V8h2zM2 13h12v2H2z"/></svg>
           <span>Download the mod</span><span class="d3-size">202 MB</span>
         </a>
@@ -781,14 +836,14 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
       <div class="d3-dlside">
         <h3>In the zip</h3>
         <ul class="d3-zip">
-          <li><span>The mod, <b>unstable-war-1.2.0.jar</b></span></li>
+          <li><span>The mod, <b>unstable-war-1.2.1.jar</b></span></li>
           <li>Every schematic</li>
           <li>The install guide</li>
           <li>The license</li>
         </ul>
         <h3>Details</h3>
         <dl class="d3-spec">
-          <dt>File</dt><dd>Unstable-War-1.2.0.zip</dd>
+          <dt>File</dt><dd>Unstable-War-1.2.1.zip</dd>
           <dt>Size</dt><dd>202 MB</dd>
           <dt>Minecraft</dt><dd>26.2</dd>
           <dt>Fabric Loader</dt><dd>0.19 or newer</dd>
@@ -807,7 +862,7 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
       <p class="lead">Short answers about versions, size, lag and sharing.</p>
     </div>
     <div class="d3-acc">
-      <details name="d3faq"><summary><span>Does it work on other Minecraft versions?</span><i class="d3-chev" aria-hidden="true"></i></summary><div class="d3-ans"><p>No. It is made for Minecraft 26.2 with Fabric. Other versions and Forge will not load it.</p></div></details>
+      <details name="d3faq"><summary><span>Does it work on other Minecraft versions?</span><i class="d3-chev" aria-hidden="true"></i></summary><div class="d3-ans"><p>Right now it works on Minecraft 26.2 with Fabric. More versions are being made. Pick yours in <a href="#versions">Which version do I need?</a> to see if it is ready.</p></div></details>
       <details name="d3faq"><summary><span>Why is the download 202 MB?</span><i class="d3-chev" aria-hidden="true"></i></summary><div class="d3-ans"><p>The schematics of the big builds are inside the mod, with the castles as ready-made pieces, so they can appear while a new world is made. Nothing else has to be downloaded.</p></div></details>
       <details name="d3faq"><summary><span>Will it lag my game?</span><i class="d3-chev" aria-hidden="true"></i></summary><div class="d3-ans"><p>The largest cities take a moment to build. In battles a lag guard limits how many soldiers fight at once. Sodium and Lithium help a lot on weaker laptops.</p></div></details>
       <details name="d3faq"><summary><span>Can I share it with friends?</span><i class="d3-chev" aria-hidden="true"></i></summary><div class="d3-ans"><p>Yes. Share the zip or this page as much as you like. Please don't sell it or say you made it.</p></div></details>
@@ -828,12 +883,12 @@ footer{position:relative;color:var(--dim);font-size:14.5px;background:var(--bg2)
       <a href="#install">Install</a><a href="#download">Download</a><a href="#faq">FAQ</a>
     </nav>
     <div class="foot-dl">
-      <a class="btn sm" href="https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.0/Unstable-War-1.2.0.zip">Download <small>202 MB</small></a>
+      <a class="btn sm" href="https://github.com/shihabalabri-alt/unstable-war/releases/download/v1.2.1/Unstable-War-1.2.1.zip">Download <small>202 MB</small></a>
       <span>Minecraft 26.2 with Fabric</span>
     </div>
   </div>
   <div class="wrap foot-base">
-    <span>Version 1.2.0. Music made by this page.</span>
+    <span>Version 1.2.1. Music made by this page.</span>
     <a href="#top">Back to top</a>
   </div>
 </footer>
